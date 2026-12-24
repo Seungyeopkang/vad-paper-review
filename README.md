@@ -49,7 +49,7 @@ vad-paper-review/
 ### 1. Feature Adaptation, Synthesis & Cross-Domain (8)
 | Status | Paper | Venue | 핵심 문제/아이디어 (1줄) | 깨지는 가정/한계 (1줄) |
 | :---: | :--- | :---: | :--- | :--- |
-| [ ] | [SimpleNet](https://arxiv.org/abs/2303.15140) | CVPR 2023 | | |
+| [x] | [**SimpleNet**](./papers/01_adaptation/01_SimpleNet_CVPR2023.md) | CVPR 2023 | 얕은 Feature Adaptor + 특징 공간 가우시안 노이즈 합성 + 경량 판별기로 메모리 뱅크 제거(77 FPS) | 선형 어댑터는 도메인 적응 한계, 등방성 가우시안≠실제 결함("노이즈 찾기"), max 오탐·다중클래스/논리이상 취약 |
 | [ ] | [ReContrast](https://arxiv.org/abs/2306.02602) | NeurIPS 2023 | | |
 | [ ] | [ReConPatch](https://arxiv.org/abs/2305.16713) | WACV 2024 | | |
 | [ ] | [GLASS](https://arxiv.org/abs/2407.09359) | ECCV 2024 | | |
