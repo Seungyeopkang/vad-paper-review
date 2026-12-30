@@ -67,7 +67,7 @@ vad-paper-review/
 | [ ] | [EfficientAD](https://arxiv.org/abs/2303.14535) | WACV 2024 | | |
 | [ ] | [HGAD](https://arxiv.org/abs/2403.13349) | ECCV 2024 | | |
 | [ ] | [MambaAD](https://arxiv.org/abs/2404.06564) | NeurIPS 2024 | | |
-| [ ] | [Dinomaly](https://arxiv.org/abs/2405.14325) | CVPR 2025 | | |
+| [x] | [**Dinomaly**](./papers/02_unified_efficiency/01_Dinomaly_CVPR2025.md) | CVPR 2025 | DINOv2 + Noisy Bottleneck(Dropout) + Unfocused Linear Attn + Loose Reconstruction으로 항등 복사 억제 | 거대 백본(DINOv2) 의존, 14×14 패치 미세결함 뭉개짐, 논리적 이상 취약, 휴리스틱 튜닝·ViT 연산 부담 |
 | [ ] | [INP-Former](https://arxiv.org/abs/2503.02424) | CVPR 2025 | | |
 | [ ] | [CostFilter-AD](https://arxiv.org/abs/2505.01476) | ICML 2025 | | |
 | [ ] | [MaskAD](https://ojs.aaai.org/index.php/AAAI/article/view/38573) | AAAI 2026 | | |
